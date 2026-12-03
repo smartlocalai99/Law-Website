@@ -166,7 +166,7 @@ export default function Header() {
           {/* WHATSAPP */}
 
           <a
-            href="https://wa.me/918310790921"
+            href="https://wa.me/917330902850"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Contact us on WhatsApp"
@@ -253,7 +253,7 @@ export default function Header() {
               </div>
             )}
             <div className="mt-5 flex flex-wrap gap-3 border-t border-white/10 pt-4">
-              <a href="https://wa.me/918310790921" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp" className="rounded-full border border-[#25D366] px-4 py-2.5 text-sm font-semibold text-[#25D366]">WhatsApp</a>
+              <a href="https://wa.me/917330902850" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp" className="rounded-full border border-[#25D366] px-4 py-2.5 text-sm font-semibold text-[#25D366]">WhatsApp</a>
               <a href="tel:9901278154" aria-label="Call Falcon Lex Legal" className="rounded-full bg-[#C5A45D] px-4 py-2.5 text-sm font-semibold text-[#102437]">Call</a>
             </div>
           </div>

@@ -217,7 +217,7 @@ export default function Footer() {
             {/* WhatsApp */}
 
             <a
-              href="https://wa.me/918310790921"
+              href="https://wa.me/917330902850"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 block text-[12px] text-[#999999] transition-colors duration-300 hover:text-[#C5A45D]"

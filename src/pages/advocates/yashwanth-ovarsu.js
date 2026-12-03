@@ -642,7 +642,7 @@ export default function YashwanthProfile() {
               {/* WhatsApp */}
 
               <a
-                href="https://wa.me/919901278154"
+                href="https://wa.me/917330902850"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-black/10 bg-white p-5 transition-colors hover:border-[#B08D57]"
@@ -655,7 +655,7 @@ export default function YashwanthProfile() {
                 </p>
 
                 <p className="mt-1.5 text-sm text-[#111111]">
-                  +91 99012 78154
+                  +91 73309 02850
                 </p>
 
               </a>

@@ -50,7 +50,7 @@ export default function ContactSection() {
 
           {/* WhatsApp */}
           <a
-            href="https://wa.me/918310790921"
+            href="https://wa.me/917330902850"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex min-w-0 flex-col items-center text-center"
@@ -64,7 +64,7 @@ export default function ContactSection() {
             </h3>
 
             <p className="mt-2 text-sm text-[#666666] transition-colors duration-300 group-hover:text-[#8B6B32]">
-              +91 83107 90921
+              +91 73309 02850
             </p>
           </a>
 
