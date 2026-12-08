@@ -4,93 +4,117 @@ import Seo from "@/components/Seo";
 import JsonLd from "@/components/JsonLd";
 import { practiceAreaSchemas } from "@/lib/schema";
 
+const SEO_TITLE = "SARFAESI & DRT Lawyer in Bangalore | Falcon Lex Legal";
+const SEO_DESCRIPTION =
+  "Looking for a SARFAESI or DRT lawyer in Bangalore? Falcon Lex Legal assists with banking disputes, loan recovery, possession matters, recovery notices and DRT proceedings.";
+
 const matters = [
-  "SARFAESI proceedings",
-  "Banking and financial disputes",
-  "Loan and recovery matters",
-  "Debt recovery proceedings",
-  "Possession and enforcement matters",
-  "DRT and related proceedings",
-  "Challenges to recovery actions",
-  "Banking-related appeals and remedies",
+  "SARFAESI Proceedings and Recovery Notices",
+  "DRT Proceedings and Debt Recovery Matters",
+  "Banking and Loan Disputes",
+  "Possession and Enforcement Matters",
+  "Challenges to Bank Recovery Actions",
+  "Secured Asset and Mortgage Disputes",
+  "Bank Auction and Related Disputes",
+  "Banking Appeals and Legal Remedies",
 ];
 
 const services = [
   {
     number: "01",
     title: "Banking Legal Consultation",
-    text: "Assessment of loan documents, notices, recovery actions and related records to understand the legal position and available remedies.",
+    text: "Review of loan agreements, sanction letters, account statements, security documents and any recovery notice, to explain the legal position, the stage of proceedings and the remedies available.",
   },
   {
     number: "02",
     title: "Legal Documentation",
-    text: "Preparation and review of replies, objections, applications, representations and other documents relating to banking and recovery proceedings.",
+    text: "Drafting of representations and objections to demand notices under Section 13(3A) of the SARFAESI Act, replies, applications and other documents in banking and recovery proceedings.",
   },
   {
     number: "03",
     title: "DRT & SARFAESI Representation",
-    text: "Representation and assistance in proceedings before the appropriate forums in relation to recovery and enforcement actions.",
+    text: "Representation before the Debt Recovery Tribunal in securitisation applications under Section 17 of the SARFAESI Act and in recovery proceedings under the Recovery of Debts and Bankruptcy Act, 1993.",
   },
   {
     number: "04",
     title: "Recovery Action Challenges",
-    text: "Legal assistance in examining and challenging appropriate recovery or enforcement measures and seeking available protective remedies.",
+    text: "Examining whether recovery measures complied with the SARFAESI Act and the Security Interest (Enforcement) Rules, 2002, and challenging them before the appropriate forum where grounds exist.",
   },
   {
     number: "05",
     title: "Possession & Enforcement Matters",
-    text: "Assistance in matters concerning possession, enforcement measures and disputes relating to secured assets.",
+    text: "Advice and assistance where possession of a secured asset is being taken, including in connection with proceedings under Section 14 of the SARFAESI Act, and disputes relating to secured assets.",
   },
   {
     number: "06",
     title: "Banking Appeals & Remedies",
-    text: "Legal assistance in appropriate appeals, further proceedings and other remedies arising from banking and recovery matters.",
+    text: "Appeals before the Debt Recovery Appellate Tribunal under Section 18 of the SARFAESI Act or Section 20 of the RDB Act, and other remedies available in the matter.",
   },
 ];
 
 const faqs = [
   {
-    question: "What matters are handled under Banking & SARFAESI?",
+    question: "What matters are handled by a Banking and SARFAESI lawyer?",
     answer:
-      "Banking & SARFAESI matters may include loan disputes, recovery proceedings, enforcement actions, possession matters, DRT proceedings and other disputes arising from banking and secured lending transactions.",
+      "A banking and SARFAESI lawyer advises and represents borrowers, guarantors and property owners in matters such as SARFAESI demand and possession notices, securitisation applications before the Debt Recovery Tribunal, recovery proceedings filed by banks before the DRT, disputes over secured assets and auctions, and appeals before the Debt Recovery Appellate Tribunal.",
   },
   {
-    question: "What is SARFAESI?",
+    question: "What is the SARFAESI Act?",
     answer:
-      "SARFAESI refers to the legal framework governing enforcement of security interests by secured creditors, subject to the requirements and remedies provided under the applicable law.",
+      "The Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 allows banks, financial institutions and certain other secured creditors to enforce security over a borrower's assets, for example by taking possession of and selling a mortgaged property, without first approaching a court, once the loan account has been classified as a non-performing asset. The procedure is governed by the Act and the Security Interest (Enforcement) Rules, 2002. The Act does not apply in certain cases listed in Section 31, such as security interests created in agricultural land.",
   },
   {
-    question: "What should I do after receiving a recovery notice from a bank?",
+    question: "What should I do after receiving a SARFAESI demand notice?",
     answer:
-      "The notice and underlying loan documents should be reviewed promptly to understand the allegations, outstanding amounts, security involved, procedural requirements and available legal remedies.",
+      "Do not ignore it. A demand notice under Section 13(2) of the SARFAESI Act calls upon the borrower to discharge the liability within sixty days from the date of the notice. During this period, the notice, loan account and security documents should be reviewed, and the borrower may submit a representation or objection under Section 13(3A). If the secured creditor does not accept it, the creditor must communicate its reasons within fifteen days of receiving it. A demand notice by itself generally does not give rise to an application before the DRT; that remedy arises once measures under Section 13(4) are taken.",
   },
   {
-    question: "Can SARFAESI proceedings be challenged?",
+    question: "Can a borrower challenge bank possession proceedings?",
     answer:
-      "Depending on the facts, applicable law and stage of proceedings, certain recovery or enforcement measures may be challenged through appropriate legal proceedings before the competent forum.",
+      "In appropriate cases, yes. Any person aggrieved by measures taken under Section 13(4) of the SARFAESI Act, such as taking possession of the secured asset, may file an application before the Debt Recovery Tribunal under Section 17 within forty-five days from the date on which the measure was taken. The DRT examines whether the measures complied with the Act and the Rules and may grant interim relief, but a stay is not automatic and depends on the facts of the case.",
   },
   {
-    question: "What documents are needed for a banking dispute?",
+    question: "What is the role of the Debt Recovery Tribunal?",
     answer:
-      "Relevant documents may include loan agreements, sanction letters, account statements, repayment records, security documents, notices issued by the lender, correspondence and previous legal or court documents.",
+      "Debt Recovery Tribunals are established under the Recovery of Debts and Bankruptcy Act, 1993. They decide applications filed by banks and financial institutions for recovery of debts of the prescribed value, in which borrowers and guarantors may file their defence and counter-claims. They also hear securitisation applications under Section 17 of the SARFAESI Act against recovery measures taken by secured creditors. Under Section 34 of the SARFAESI Act, civil courts cannot entertain matters that the DRT or the Appellate Tribunal is empowered to decide.",
   },
   {
-    question: "Do you handle SARFAESI matters in Bengaluru?",
+    question: "What is the difference between DRT and DRAT?",
     answer:
-      "Yes. Falcon Lex Legal is based in Bengaluru and assists clients with banking and SARFAESI matters before the appropriate forums. The suitable forum depends on the nature of the matter and the stage of proceedings.",
+      "The Debt Recovery Tribunal (DRT) is the first forum for recovery applications and SARFAESI challenges. The Debt Recovery Appellate Tribunal (DRAT) hears appeals against DRT orders, under Section 18 of the SARFAESI Act and Section 20 of the RDB Act. A borrower appealing to the DRAT is generally required to make a pre-deposit; under Section 18 of the SARFAESI Act, this is fifty percent of the amount claimed by the secured creditor or determined by the DRT, whichever is less, which the DRAT may reduce to not less than twenty-five percent.",
+  },
+  {
+    question: "Can a bank auction or sale of secured property be challenged?",
+    answer:
+      "Possibly. Sale of a secured asset is a measure under Section 13(4) of the SARFAESI Act, and its legality may be challenged before the DRT under Section 17, for example where the notice of sale or the procedure under the Security Interest (Enforcement) Rules, 2002 was not followed. The Rules generally require thirty days' notice to the borrower before the sale of immovable secured assets. Under Section 13(8), if the borrower tenders the dues together with costs and charges before the date of publication of the auction notice, the secured asset cannot be sold. Each case depends on its facts and timing.",
+  },
+  {
+    question: "What documents are needed for a SARFAESI or DRT case?",
+    answer:
+      "Usually the loan agreement and sanction letter, security and mortgage documents, any guarantee deed, loan account statements and repayment records, all notices received from the lender, including any demand notice, possession notice and sale notice, your replies or representations, and any earlier DRT or court papers.",
+  },
+  {
+    question: "Can a guarantor seek legal assistance in bank recovery proceedings?",
+    answer:
+      "Yes. Under Section 2(1)(f) of the SARFAESI Act, the term \"borrower\" includes a person who has given a guarantee or created a mortgage or pledge as security for the financial assistance, so guarantors may receive notices and may use the remedies available to borrowers. A guarantor's liability depends on the terms of the guarantee and the facts, so the guarantee and loan documents should be reviewed before taking any step.",
+  },
+  {
+    question: "Does Falcon Lex Legal handle banking and SARFAESI matters in Bengaluru and across Karnataka?",
+    answer:
+      "Yes. Falcon Lex Legal is based in Bengaluru and assists borrowers, guarantors, property owners and other affected parties with banking and SARFAESI matters arising across Karnataka, including proceedings before the Debt Recovery Tribunal and the appellate forum. Consultations are available by appointment at our office, and e-consultation can also be arranged.",
   },
 ];
 
 export default function BankingSarfaesi() {
   return (
     <main className="min-h-screen bg-[#0A0A0A] text-[#F5F1E8]">
-      <Seo title="Banking & SARFAESI Matters | Falcon Lex Legal" description="Information on banking disputes, recovery matters and SARFAESI proceedings handled by Falcon Lex Legal, a Bengaluru-based legal practice." path="/practice-areas/banking-sarfaesi" />
-      <JsonLd data={practiceAreaSchemas({ name: "Banking & SARFAESI Matters", path: "/practice-areas/banking-sarfaesi", description: "Information on banking disputes, recovery matters and SARFAESI proceedings handled by Falcon Lex Legal, a Bengaluru-based legal practice.", faqs })} />
+      <Seo title={SEO_TITLE} description={SEO_DESCRIPTION} path="/practice-areas/banking-sarfaesi" />
+      <JsonLd data={practiceAreaSchemas({ name: "Banking & SARFAESI Matters", path: "/practice-areas/banking-sarfaesi", description: SEO_DESCRIPTION, faqs })} />
       {/* HERO */}
       <section className="relative min-h-[520px] overflow-hidden">
         <img
           src="/banking-sarfaesi.jpg"
-          alt="Banking Law and SARFAESI Act 2002 books beside a demand notice, gavel, model house and keys"
+          alt="Banking Law and SARFAESI Act 2002 books beside a demand notice, gavel, model house and keys, representing SARFAESI and banking legal matters"
           loading="eager"
           fetchPriority="high"
           decoding="async"
@@ -114,12 +138,13 @@ export default function BankingSarfaesi() {
             </p>
 
             <h1 className="mt-3 font-serif text-4xl leading-tight text-[#F5F1E8] sm:text-5xl lg:text-6xl">
-              Banking &amp; SARFAESI Advocates in Bengaluru
+              Banking and SARFAESI Lawyers in Bangalore
             </h1>
 
             <p className="mt-4 max-w-2xl text-sm leading-7 text-[#D0D6D9] sm:text-base">
-              Legal assistance in banking disputes, loan recovery, SARFAESI
-              proceedings, DRT matters and enforcement-related disputes.
+              Legal assistance for borrowers, guarantors and property owners in
+              SARFAESI proceedings, DRT matters, loan recovery disputes and
+              possession and enforcement actions.
             </p>
           </div>
         </div>
@@ -134,29 +159,33 @@ export default function BankingSarfaesi() {
             </p>
 
             <h2 className="mt-3 max-w-xl font-serif text-3xl leading-tight text-[#0A0A0A] sm:text-4xl">
-              SARFAESI and Banking Recovery Matters in Bengaluru
+              SARFAESI and Banking Dispute Lawyers in Bengaluru
             </h2>
 
             <div className="mt-5 max-w-2xl space-y-4 text-sm leading-7 text-[#666666]">
               <p>
                 Banking and SARFAESI matters often involve complex loan
-                documentation, secured assets, recovery proceedings and
-                statutory requirements. Falcon Lex Legal is a Bengaluru law
-                firm assisting borrowers, property owners and other affected
-                parties with banking and SARFAESI matters before the
-                appropriate forums.
+                documentation, secured assets, recovery notices and strict
+                statutory timelines. Falcon Lex Legal is a Bengaluru law firm
+                assisting borrowers, guarantors, property owners and other
+                affected parties with banking disputes and SARFAESI
+                proceedings before the appropriate forums.
               </p>
 
               <p>
-                We assist borrowers, property owners and other affected
-                parties in understanding notices, recovery actions and
-                available legal remedies under the applicable framework.
+                You may need a SARFAESI lawyer in Bangalore if you have
+                received a demand notice or possession notice from a bank, if
+                your property has been listed for auction, or if a bank has
+                filed a recovery application against you before the Debt
+                Recovery Tribunal. As DRT and banking advocates in Bangalore,
+                we help clients understand notices, recovery actions and the
+                legal remedies available at each stage.
               </p>
 
               <p>
                 Each matter is assessed on the basis of the loan documents,
                 account records, security documents, notices, correspondence
-                and the specific circumstances involved. Advocates <Link href="/advocates/kishan-shetty">Kishan Shetty S.R.</Link> and
+                and the specific circumstances involved. Advocates <Link href="/advocates/kishan-shetty">Kishan Shetty S.R.</Link> and{" "}
                 <Link href="/advocates/yashwanth-ovarsu">Yashwanth Ovarsu</Link> both include banking and recovery matters in their
                 practice.
               </p>
@@ -168,9 +197,9 @@ export default function BankingSarfaesi() {
               Matters Covered
             </p>
 
-            <h3 className="mt-3 font-serif text-2xl text-[#F5F1E8]">
-              Banking &amp; Recovery Matters
-            </h3>
+            <h2 className="mt-3 font-serif text-2xl text-[#F5F1E8]">
+              Banking and SARFAESI Matters We Handle
+            </h2>
 
             <div className="my-6 h-px bg-[#C5A45D]/30" />
 
@@ -182,9 +211,9 @@ export default function BankingSarfaesi() {
                 >
                   <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#C5A45D]" />
 
-                  <p className="text-sm leading-6 text-[#B8BEC2] transition group-hover:text-[#C5A45D]">
+                  <h3 className="text-sm leading-6 text-[#B8BEC2] transition group-hover:text-[#C5A45D]">
                     {matter}
-                  </p>
+                  </h3>
                 </div>
               ))}
             </div>
@@ -201,12 +230,13 @@ export default function BankingSarfaesi() {
             </p>
 
             <h2 className="mt-3 font-serif text-3xl leading-tight text-[#0A0A0A] sm:text-4xl">
-              Banking &amp; SARFAESI Legal Services
+              Our Banking and SARFAESI Legal Services
             </h2>
 
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#666666]">
-              Legal assistance for banking disputes, recovery actions and
-              proceedings concerning secured assets.
+              Legal assistance for borrowers and property owners facing bank
+              recovery notices, SARFAESI action or DRT proceedings, from the
+              first review of a notice to appeals.
             </p>
           </div>
 
@@ -243,7 +273,7 @@ export default function BankingSarfaesi() {
               </p>
 
               <h2 className="mt-4 font-serif text-3xl leading-tight text-[#F5F1E8] sm:text-4xl">
-                Our Approach to SARFAESI and Recovery Matters
+                Our Approach to Banking and Recovery Matters
               </h2>
             </div>
 
@@ -251,17 +281,96 @@ export default function BankingSarfaesi() {
               <p>
                 Banking and recovery proceedings can involve detailed loan
                 records, security documents, notices and procedural
-                requirements. A careful review of the available documents
-                helps identify the relevant issues and available remedies.
+                requirements. Our approach generally involves the following
+                stages.
               </p>
 
               <p>
-                 Our approach focuses on understanding the client&apos;s
-                circumstances, examining the underlying records and preparing
-                the matter for the appropriate legal proceedings while keeping
-                the client informed throughout the process.
+                1. Identifying the stage: whether the matter is at the demand
+                notice, possession, auction or DRT recovery stage, since the
+                available remedies differ at each stage.
+              </p>
+
+              <p>
+                2. Reviewing the records: examining the loan and security
+                documents, account statements and the notices served, to check
+                compliance with the Act and the Rules.
+              </p>
+
+              <p>
+                3. Responding: preparing a representation under Section
+                13(3A), a securitisation application under Section 17 once
+                measures under Section 13(4) have been taken, or a defence in
+                DRT recovery proceedings, as the matter requires.
+              </p>
+
+              <p>
+                4. Appeals and further remedies: advising on DRT orders and
+                pursuing appeals before the appellate tribunal where
+                appropriate, while keeping the client informed throughout the
+                process.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* BORROWERS — WHITE (reuses this page's existing section classes) */}
+      <section className="bg-white text-[#0A0A0A]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-12 sm:px-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-12 lg:py-16">
+          <div>
+            <p className="text-[10px] font-semibold uppercase tracking-[3px] text-[#C5A45D]">
+              Borrowers &amp; Guarantors
+            </p>
+
+            <h2 className="mt-3 font-serif text-3xl leading-tight text-[#0A0A0A] sm:text-4xl">
+              Legal Assistance for Borrowers and Affected Property Owners
+            </h2>
+          </div>
+
+          <div className="space-y-4 text-sm leading-7 text-[#666666]">
+            <p>
+              The SARFAESI Act allows secured creditors to enforce security
+              without first going to court, so a borrower&apos;s opportunities
+              to respond are tied to specific stages. After a demand notice
+              under Section 13(2), the borrower may raise a representation or
+              objection under Section 13(3A). An application before the Debt
+              Recovery Tribunal under Section 17 becomes available once
+              measures under Section 13(4), such as taking possession, have
+              been taken, and is to be filed within forty-five days from the
+              date of that measure.
+            </p>
+
+            <p>
+              Not every bank recovery action is taken under SARFAESI, and not
+              every mortgaged property is covered by it. Section 31 excludes
+              certain cases, such as security interests in agricultural land,
+              and banks may also seek recovery through an application before
+              the DRT under the Recovery of Debts and Bankruptcy Act, 1993.
+              Guarantors and persons who have mortgaged their property as
+              security are treated as borrowers under the Act, and Section 17
+              is available to any person aggrieved by the measures taken.
+            </p>
+
+            <p>
+              Where the dispute concerns title to property rather than the
+              loan, our{" "}
+              <Link href="/practice-areas/real-estate-property-law">real estate and property law</Link>{" "}
+              practice may assist. Ordinary civil suits are handled by our{" "}
+              <Link href="/practice-areas/civil-litigation">civil litigation</Link>{" "}
+              practice, business payment disputes by{" "}
+              <Link href="/practice-areas/commercial-litigation">commercial litigation</Link>,
+              and general preventive advice by our{" "}
+              <Link href="/practice-areas/legal-advisory">legal advisory</Link>{" "}
+              practice.
+            </p>
+
+            <p>
+              No stay of possession or auction can be guaranteed; relief
+              depends on the facts and the tribunal&apos;s assessment.{" "}
+              <Link href="/#contact">Contact Falcon Lex Legal</Link> to discuss
+              your matter with a SARFAESI advocate in Bangalore.
+            </p>
           </div>
         </div>
       </section>
@@ -275,7 +384,7 @@ export default function BankingSarfaesi() {
             </p>
 
             <h2 className="mt-3 font-serif text-3xl leading-tight text-[#0A0A0A] sm:text-4xl">
-              SARFAESI and Banking FAQs
+              Frequently Asked Questions on Banking and SARFAESI
             </h2>
 
             <p className="mt-4 max-w-md text-sm leading-7 text-[#666666]">

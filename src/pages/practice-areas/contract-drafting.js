@@ -4,15 +4,19 @@ import Seo from "@/components/Seo";
 import JsonLd from "@/components/JsonLd";
 import { practiceAreaSchemas } from "@/lib/schema";
 
+const SEO_TITLE = "Contract Drafting Lawyer in Bangalore | Falcon Lex Legal";
+const SEO_DESCRIPTION =
+  "Looking for a contract drafting lawyer in Bangalore? Falcon Lex Legal assists with drafting, reviewing and revising commercial, business, employment, service and other agreements.";
+
 const matters = [
-  "Commercial agreements",
-  "Service agreements",
-  "Employment and consultancy agreements",
-  "Non-disclosure agreements",
-  "Lease and rental agreements",
-  "Sale and purchase agreements",
-  "Partnership and business agreements",
-  "Legal notices and contractual documentation",
+  "Commercial and Business Agreements",
+  "Service and Consultancy Agreements",
+  "Employment Agreements",
+  "Non-Disclosure and Confidentiality Agreements",
+  "Lease and Rental Agreements",
+  "Sale and Purchase Agreements",
+  "Partnership and Business Agreements",
+  "Legal Notices and Contractual Documentation",
 ];
 
 const services = [
@@ -20,83 +24,103 @@ const services = [
     number: "01",
     title: "Contract Drafting",
     description:
-      "Preparation of clear and commercially practical agreements based on the requirements, interests and objectives of the client.",
+      "Preparation of clear and commercially practical agreements, including commercial, vendor, supplier and service agreements, based on the transaction and the client's requirements rather than a one-size-fits-all template.",
   },
   {
     number: "02",
     title: "Contract Review",
     description:
-      "Detailed review of contractual terms to identify legal risks, unclear provisions, obligations and areas requiring negotiation.",
+      "Detailed review of an agreement before signing to identify legal risks, unclear provisions, one-sided terms, obligations and points that may need negotiation.",
   },
   {
     number: "03",
-    title: "Commercial Agreements",
+    title: "Contract Revision and Modification",
     description:
-      "Drafting and review of agreements supporting business relationships, transactions, services, partnerships and commercial arrangements.",
+      "Revising existing agreements, preparing amendments or addenda, and documenting changes agreed between the parties so that the revised terms are clear and properly recorded.",
   },
   {
     number: "04",
-    title: "Employment & Consultancy",
+    title: "Contractual Risk Assessment",
     description:
-      "Assistance with employment, consultancy, confidentiality and related agreements covering responsibilities, obligations and legal protections.",
+      "Assessing and structuring provisions on liability, indemnity, confidentiality, termination and dispute resolution to suit the transaction and the parties' interests.",
   },
   {
     number: "05",
-    title: "Contractual Risk Protection",
+    title: "Employment & Consultancy",
     description:
-      "Assistance in structuring provisions relating to liability, confidentiality, termination, indemnity, dispute resolution and other legal protections.",
+      "Drafting and review of employment, consultancy, independent contractor and confidentiality agreements covering roles, payment, confidentiality, intellectual property and exit terms.",
   },
   {
     number: "06",
     title: "Contractual Disputes & Remedies",
     description:
-      "Legal assistance concerning contractual breaches, notices, enforcement issues, negotiations and appropriate legal remedies arising from agreements.",
+      "Advice on contractual notices, alleged breaches and the remedies available under an agreement, including drafting legal notices and replies before a dispute escalates.",
   },
 ];
 
 const faqs = [
   {
-    question: "What types of contracts can you draft?",
+    question: "What types of contracts and agreements can a lawyer draft?",
     answer:
-      "We assist with a range of agreements including commercial contracts, service agreements, employment and consultancy agreements, non-disclosure agreements, lease agreements, sale and purchase agreements and other legal documents.",
+      "A lawyer can draft most agreements used by individuals and businesses, such as commercial and vendor agreements, service and consultancy agreements, employment agreements, non-disclosure agreements, lease and rental agreements, sale and purchase agreements, partnership deeds and related contractual documents and notices. Each should be prepared for the specific transaction, as a single template is rarely suitable for every situation.",
   },
   {
     question: "Why should I have a contract reviewed before signing?",
     answer:
-      "A legal review can help identify unclear obligations, unfavourable terms, potential liabilities, termination provisions, dispute-resolution clauses and other risks before the agreement is signed.",
+      "A legal review can identify unclear obligations, one-sided terms, potential liabilities, termination rights, dispute-resolution provisions and other risks before you are bound by them. It also gives you the opportunity to negotiate changes. Review reduces risk but cannot eliminate every possibility of a future dispute.",
   },
   {
-    question: "Can you modify an existing contract?",
+    question: "Can an existing agreement be revised or modified?",
     answer:
-      "Yes. Existing agreements can be reviewed and revised to address specific legal, commercial or practical requirements.",
+      "Yes, generally with the agreement of the parties. Changes are usually recorded in a written amendment, addendum or supplementary agreement, following any procedure for amendments set out in the original contract. Depending on the instrument, the amendment may need to be stamped, and in some cases registered, in the same way as the original.",
   },
   {
-    question: "Can contracts include dispute-resolution clauses?",
+    question: "What is the difference between contract drafting and contract review?",
     answer:
-      "Yes. Depending on the nature of the agreement, appropriate provisions relating to negotiation, mediation, arbitration, jurisdiction and other dispute-resolution mechanisms can be considered.",
+      "Contract drafting means preparing a new agreement from the parties' instructions, so that it records the commercial terms and addresses the relevant legal risks. Contract review means examining an agreement already prepared, often by the other party, to identify risks, unclear terms and points to negotiate, and suggesting changes.",
   },
   {
-    question: "What information is needed to draft a contract?",
+    question: "What should be included in a commercial agreement?",
     answer:
-      "The relevant parties, purpose of the agreement, commercial terms, responsibilities, payment terms, duration, termination requirements and other specific business or transaction details are generally required.",
+      "It depends on the transaction, but a commercial agreement usually identifies the parties and the scope of goods or services; sets out price, payment terms and timelines; and deals with performance standards, confidentiality, intellectual property where relevant, liability and indemnity, term and termination, and the governing law and dispute-resolution mechanism. The provisions should be tailored to the nature of the transaction and the interests of the parties.",
   },
   {
-    question: "Do you draft contracts for clients in Bengaluru?",
+    question: "Why is an indemnity clause important in a contract?",
     answer:
-      "Yes. Falcon Lex Legal is based in Bengaluru and drafts and reviews agreements for individuals, businesses and organisations. Documents can be discussed by appointment or at our office.",
+      "An indemnity clause allocates responsibility for specified losses, for example losses arising from a party's breach, negligence or third-party claims. The Indian Contract Act, 1872 recognises contracts of indemnity in Sections 124 and 125, and contractual indemnities are often drafted more broadly. Its scope, any caps or exclusions, and how it interacts with limitation-of-liability provisions should be considered carefully for each transaction.",
+  },
+  {
+    question: "What is an NDA and when should it be used?",
+    answer:
+      "A non-disclosure agreement (NDA) is a contract in which one or both parties agree to keep specified information confidential and to use it only for an agreed purpose. It is commonly used before sharing business plans, technical information or other sensitive information with a potential partner, investor, vendor or employee. An NDA helps define obligations and remedies, but it cannot guarantee that information will never be misused, so its scope, duration and exclusions should be drafted carefully.",
+  },
+  {
+    question: "Can an agreement include an arbitration or mediation clause?",
+    answer:
+      "Yes. Under Section 7 of the Arbitration and Conciliation Act, 1996, an arbitration agreement must be in writing and may be a clause in the contract. Parties can also provide for negotiation or mediation before arbitration or court proceedings. Whether such a clause is suitable depends on the transaction, and the clause should be drafted carefully, covering matters such as the seat, the number of arbitrators and the appointment procedure. The Supreme Court has held that clauses allowing one party alone to appoint a sole arbitrator are not valid.",
+  },
+  {
+    question: "What information and documents are required for contract drafting?",
+    answer:
+      "Generally, the names and details of the parties, the purpose of the agreement, the commercial terms, each party's responsibilities, payment terms, duration and termination requirements, any earlier drafts, term sheets or correspondence, and any specific concerns you want the agreement to address. For property-related agreements, the relevant property documents are also needed.",
+  },
+  {
+    question: "Does Falcon Lex Legal provide contract drafting and review services in Bengaluru?",
+    answer:
+      "Yes. Falcon Lex Legal is based in Bengaluru and drafts, reviews and revises agreements for individuals, businesses and organisations. Documents can be discussed by appointment at our office, and e-consultation can also be arranged.",
   },
 ];
 
 export default function ContractDrafting() {
   return (
     <main className="min-h-screen bg-[#0A0A0A] text-[#F5F1E8]">
-      <Seo title="Contract Drafting & Review | Falcon Lex Legal" description="Learn about contract drafting and agreement review for individuals and businesses from Falcon Lex Legal, based in Bengaluru, Karnataka." path="/practice-areas/contract-drafting" />
-      <JsonLd data={practiceAreaSchemas({ name: "Contract Drafting & Review", path: "/practice-areas/contract-drafting", description: "Learn about contract drafting and agreement review for individuals and businesses from Falcon Lex Legal, based in Bengaluru, Karnataka.", faqs })} />
+      <Seo title={SEO_TITLE} description={SEO_DESCRIPTION} path="/practice-areas/contract-drafting" />
+      <JsonLd data={practiceAreaSchemas({ name: "Contract Drafting & Review", path: "/practice-areas/contract-drafting", description: SEO_DESCRIPTION, faqs })} />
       {/* Hero */}
       <section className="relative min-h-[520px] overflow-hidden bg-[#0A0A0A]">
         <img
           src="/contract-drafting.jpg"
-          alt="Lawyer and client reviewing a contract agreement at a desk with a gavel"
+          alt="Lawyer and client reviewing a contract agreement at a desk with a gavel, representing contract drafting and review in Bengaluru"
           loading="eager"
           fetchPriority="high"
           decoding="async"
@@ -120,13 +144,13 @@ export default function ContractDrafting() {
             </p>
 
             <h1 className="font-serif text-4xl leading-tight text-[#F5F1E8] sm:text-5xl lg:text-6xl">
-              Contract Drafting Advocates in Bengaluru
+              Contract Drafting and Review Lawyers in Bangalore
             </h1>
 
             <p className="mt-4 max-w-2xl text-sm leading-7 text-[#D0D6D9] sm:text-base">
-              Professional drafting and review of commercial, business,
-              employment, property and other agreements with a focus on
-              clarity, legal protection and practical requirements.
+              Drafting, review and revision of commercial, business,
+              employment, service, property and other agreements with a focus
+              on clarity, legal protection and practical requirements.
             </p>
           </div>
         </div>
@@ -141,7 +165,7 @@ export default function ContractDrafting() {
             </p>
 
             <h2 className="font-serif text-3xl leading-tight sm:text-4xl">
-              Contract Drafting and Review in Bengaluru
+              Legal Agreement Drafting and Review in Bengaluru
             </h2>
 
             <div className="mt-6 space-y-4 text-sm leading-7 text-[#5F666B] sm:text-[15px]">
@@ -149,40 +173,47 @@ export default function ContractDrafting() {
                 A well-drafted contract clearly defines the rights,
                 responsibilities and obligations of the parties and can help
                 reduce uncertainty in a business or personal transaction.
+                Under the Indian Contract Act, 1872, many agreements are
+                binding even if made orally, but a clear written agreement
+                makes the terms easier to prove and enforce.
               </p>
 
               <p>
-                We assist individuals, businesses and organisations with
-                drafting, reviewing and revising agreements based on their
-                specific legal and commercial requirements. Falcon Lex Legal is
-                a Bengaluru law firm assisting clients with contract drafting,
-                review and other legal drafts.
+                You may need a contract drafting lawyer in Bangalore when
+                starting a business relationship, engaging a vendor, employee
+                or consultant, sharing confidential information, renting
+                premises, or signing an agreement prepared by the other side.
+                Falcon Lex Legal is a Bengaluru law firm assisting
+                individuals, businesses and organisations with drafting,
+                reviewing and revising agreements based on their specific
+                legal and commercial requirements.
               </p>
 
               <p>
                 Particular attention is given to important provisions such as
                 payment obligations, timelines, confidentiality, liability,
-                termination and dispute resolution. The practice of advocate
-                <Link href="/advocates/kishan-shetty">Kishan Shetty S.R.</Link> includes contract drafting and legal opinions. Where a
-                contract dispute has already arisen, see our
+                termination and dispute resolution. The practice of advocate{" "}
+                <Link href="/advocates/kishan-shetty">Kishan Shetty S.R.</Link> includes contract drafting and legal opinions, and the practice of advocate{" "}
+                <Link href="/advocates/yashwanth-ovarsu">Yashwanth Ovarsu</Link> includes contracts and legal advice. Where a
+                contract dispute has already arisen, see our{" "}
                 <Link href="/practice-areas/commercial-litigation">commercial litigation</Link> practice.
               </p>
             </div>
           </div>
 
           <div className="rounded-2xl bg-[#0A0A0A] p-7 sm:p-9 lg:p-8">
-            <p className="mb-6 text-[11px] uppercase tracking-[0.25em] text-[#C5A45D]">
-              Matters Covered
-            </p>
+            <h2 className="mb-6 text-[11px] uppercase tracking-[0.25em] text-[#C5A45D]">
+              Types of Contracts and Agreements We Handle
+            </h2>
 
             <div className="space-y-4">
               {matters.map((matter) => (
                 <div key={matter} className="flex items-start gap-3">
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#C5A45D]" />
 
-                  <p className="text-sm leading-6 text-[#D0D6D9]">
+                  <h3 className="text-sm leading-6 text-[#D0D6D9]">
                     {matter}
-                  </p>
+                  </h3>
                 </div>
               ))}
             </div>
@@ -199,12 +230,14 @@ export default function ContractDrafting() {
             </p>
 
             <h2 className="font-serif text-3xl leading-tight sm:text-4xl">
-              Contract Drafting Services in Bengaluru
+              Our Contract Drafting and Review Services
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-[#5F666B] sm:text-[15px]">
-              Practical legal assistance for drafting, reviewing and
-              strengthening contractual arrangements.
+              Whether you need an agreement drafting lawyer in Bangalore for a
+              new arrangement or a contract review before signing, we provide
+              practical assistance for drafting, reviewing and strengthening
+              contractual arrangements.
             </p>
           </div>
 
@@ -231,6 +264,64 @@ export default function ContractDrafting() {
         </div>
       </section>
 
+      {/* Important Terms — WHITE (reuses this page's existing section classes) */}
+      <section className="bg-white text-[#0A0A0A]">
+        <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 sm:px-10 lg:grid-cols-[0.75fr_1.25fr] lg:px-12 lg:py-20 xl:px-16">
+          <div>
+            <p className="mb-4 text-[11px] uppercase tracking-[0.28em] text-[#B08D3C]">
+              Key Provisions
+            </p>
+
+            <h2 className="font-serif text-3xl leading-tight sm:text-4xl">
+              Important Contract Terms and Legal Protections
+            </h2>
+          </div>
+
+          <div className="space-y-4 text-sm leading-7 text-[#5F666B] sm:text-[15px]">
+            <p>
+              Payment and performance: price, payment schedule, delivery or
+              service timelines and the consequences of delay should be clear.
+              A sum agreed as compensation for breach is generally limited by
+              Section 74 of the Indian Contract Act to reasonable compensation,
+              not exceeding the amount stated.
+            </p>
+
+            <p>
+              Confidentiality, liability and indemnity: these clauses decide
+              who bears which risks. They should be drafted for the specific
+              transaction, as standard clauses do not protect against every
+              risk. In employment agreements, restrictions on working for
+              others after the employment ends are generally not enforceable
+              because of Section 27 of the Indian Contract Act.
+            </p>
+
+            <p>
+              Termination and dispute resolution: the agreement should state
+              how and when it can be ended, and whether disputes go to courts
+              chosen from those that have jurisdiction, or to{" "}
+              <Link href="/practice-areas/arbitration-mediation">arbitration or mediation</Link>.
+              Not every agreement needs an arbitration clause.
+            </p>
+
+            <p>
+              Stamping, registration and signatures: stamp duty in Karnataka
+              depends on the type of instrument under the Karnataka Stamp Act,
+              1957. An insufficiently stamped document is not void, but it may
+              not be admissible in evidence until the duty and penalty are
+              paid. Most commercial contracts do not require registration or
+              notarisation, but some instruments do; for example, under the
+              Registration Act, 1908, leases of immovable property from year
+              to year, for a term exceeding one year or reserving a yearly rent
+              must be registered. Electronic signatures are recognised
+              under the Information Technology Act, 2000, except for certain
+              documents such as wills, powers of attorney and contracts for the
+              sale of immovable property. For property transactions, see our{" "}
+              <Link href="/practice-areas/real-estate-property-law">real estate and property law</Link> practice.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Approach */}
       <section className="bg-[#0A0A0A]">
         <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 sm:px-10 lg:grid-cols-[0.8fr_1.2fr] lg:px-12 lg:py-16 xl:px-16">
@@ -240,7 +331,7 @@ export default function ContractDrafting() {
             </p>
 
             <h2 className="mt-4 max-w-lg font-serif text-3xl leading-tight text-[#F5F1E8] sm:text-4xl">
-              Careful Drafting. Practical Contractual Protection.
+              Our Approach to Contract Drafting
             </h2>
           </div>
 
@@ -256,9 +347,21 @@ export default function ContractDrafting() {
             <p>
               We review relevant documents and contractual terms carefully,
               identify areas requiring clarification or protection and provide
-              practical legal guidance. Where appropriate, agreements can be
+              practical legal guidance. Where appropriate, agreements are
               structured to address liability, confidentiality, termination,
-              dispute resolution and other important contractual issues.
+              dispute resolution and other important contractual issues, and
+              drafts are revised until the terms reflect what the parties have
+              agreed.
+            </p>
+
+            <p>
+              A carefully drafted agreement reduces uncertainty but cannot
+              prevent every dispute. For broader preventive advice, see our{" "}
+              <Link href="/practice-areas/legal-advisory">legal advisory</Link>{" "}
+              practice, and where a dispute reaches court, our{" "}
+              <Link href="/practice-areas/civil-litigation">civil litigation</Link>{" "}
+              practice. <Link href="/#contact">Contact Falcon Lex Legal</Link> to
+              discuss your agreement with a contract lawyer in Bangalore.
             </p>
           </div>
         </div>
@@ -273,7 +376,7 @@ export default function ContractDrafting() {
             </p>
 
             <h2 className="font-serif text-3xl leading-tight sm:text-4xl">
-              Contract Drafting FAQs
+              Frequently Asked Questions on Contract Drafting
             </h2>
 
             <p className="mt-5 max-w-md text-sm leading-7 text-[#62686C]">

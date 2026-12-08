@@ -4,93 +4,117 @@ import Seo from "@/components/Seo";
 import JsonLd from "@/components/JsonLd";
 import { practiceAreaSchemas } from "@/lib/schema";
 
+const SEO_TITLE = "Commercial Litigation Lawyer in Bangalore | Falcon Lex Legal";
+const SEO_DESCRIPTION =
+  "Commercial litigation lawyer in Bangalore for business disputes, contract breaches, partnership and shareholder disputes, payment claims and commercial court proceedings.";
+
 export default function CommercialLitigation() {
   const matters = [
     "Commercial Contract Disputes",
-    "Business & Partnership Disputes",
-    "Shareholder & Corporate Disputes",
+    "Business and Partnership Disputes",
+    "Shareholder and Corporate Disputes",
     "Breach of Commercial Agreements",
-    "Payment & Recovery Disputes",
+    "Payment and Recovery Disputes",
     "Business-Related Injunction Matters",
-    "Supplier & Service-Provider Disputes",
-    "Commercial Appeals & Related Proceedings",
+    "Supplier and Service-Provider Disputes",
+    "Commercial Appeals and Related Proceedings",
   ];
 
   const services = [
     {
       number: "01",
       title: "Case Assessment",
-      text: "Review of the commercial relationship, agreements, transaction records and legal issues to understand the matter and identify the appropriate legal course of action.",
+      text: "Review of the commercial relationship, agreements, invoices and correspondence to identify the legal issues, limitation, the appropriate forum and the remedies available.",
     },
     {
       number: "02",
       title: "Legal Research & Strategy",
-      text: "Review of applicable law and relevant contractual and commercial issues to develop a structured approach suited to the circumstances of the dispute.",
+      text: "Analysis of the contract terms and the applicable law, including the Indian Contract Act, 1872 and the Commercial Courts Act, 2015, to develop a strategy suited to the dispute.",
     },
     {
       number: "03",
       title: "Drafting & Documentation",
-      text: "Preparation and review of commercial agreements, notices, replies, pleadings and other legal documents connected with the matter.",
+      text: "Drafting of legal notices and replies, plaints, written statements, applications, affidavits and other pleadings in commercial disputes.",
     },
     {
       number: "04",
       title: "Court Representation",
-      text: "Representation before the appropriate court, tribunal or forum, including assistance during hearings and related commercial proceedings.",
+      text: "Representation before the Commercial Courts, civil courts and other appropriate forums in Bengaluru, through hearings, evidence and arguments.",
     },
     {
       number: "05",
       title: "Interim & Protective Relief",
-      text: "Assistance in seeking appropriate injunctions, protective orders and other interim remedies to safeguard commercial interests.",
+      text: "Applications for temporary injunctions, protective orders and other interim relief to safeguard business interests while a dispute is pending.",
     },
     {
       number: "06",
       title: "Appeals & Further Proceedings",
-      text: "Legal assistance in appropriate commercial appeals, revisions and other further proceedings arising from the dispute.",
+      text: "Appeals from decrees and orders in commercial disputes, including under Section 13 of the Commercial Courts Act, 2015, and other further proceedings.",
     },
   ];
 
   const faqs = [
     {
-      question: "What matters are handled under Commercial Litigation?",
+      question: "What does a commercial litigation lawyer do?",
       answer:
-        "Commercial Litigation may involve disputes relating to business contracts, partnerships, shareholders, payments, suppliers, service providers, commercial transactions and other business-related legal matters.",
+        "A commercial litigation lawyer advises and represents businesses in disputes arising from commercial dealings, such as breach of contract, unpaid invoices, partnership and shareholder disagreements, and disputes with suppliers or service providers. The work includes assessing the documents and legal position, sending or replying to legal notices, exploring settlement, filing or defending suits, seeking interim relief and handling appeals.",
     },
     {
-      question: "Can a business dispute be settled without going to court?",
+      question: "When should a business consult a commercial dispute lawyer?",
       answer:
-        "Yes. Depending on the nature of the dispute and the interests of the parties, negotiation, mediation, arbitration or other settlement mechanisms may be considered.",
+        "Ideally as soon as a dispute begins to affect payments, performance or the business relationship, for example when a counterparty stops paying, refuses to perform or terminates a contract, or when your business receives a legal notice. It is also advisable to take advice before sending a formal communication that may affect your legal position. Early advice helps preserve evidence, track limitation periods and keep settlement options open.",
     },
     {
-      question: "What documents are important in a commercial dispute?",
+      question: "Can I take legal action for breach of a commercial agreement?",
       answer:
-        "Relevant documents may include contracts, invoices, purchase orders, payment records, correspondence, emails, notices, company records and other documents connected with the commercial relationship.",
+        "Possibly, depending on the terms of the agreement, the nature of the breach, the loss suffered and the available evidence. Under Sections 73 and 74 of the Indian Contract Act, 1872, a party who suffers loss because of a breach may claim compensation, subject to the contract terms and proof of loss, and in some cases specific performance or an injunction may be sought under the Specific Relief Act, 1963. If the agreement contains an arbitration clause, the dispute may need to be referred to arbitration.",
     },
     {
-      question: "Can I take legal action for breach of a commercial contract?",
+      question: "What can I do if another business fails to pay my invoices?",
       answer:
-        "Depending on the terms of the contract, the nature of the breach and the applicable law, appropriate legal remedies may be available for a contractual default.",
+        "Gather the contract or purchase orders, invoices, delivery or completion records and any correspondence acknowledging the dues, and send a legal notice demanding payment. If the amount remains unpaid, the options may include a suit for recovery before the appropriate court, a summary suit under Order XXXVII of the Code of Civil Procedure for a liquidated amount payable under a written contract, or arbitration if the contract provides for it. Where the supplier is a registered micro or small enterprise, a reference to the Micro and Small Enterprises Facilitation Council under the MSMED Act, 2006 may also be available. Limitation periods apply.",
     },
     {
-      question: "How should I respond to a commercial legal notice?",
+      question: "How are partnership disputes legally resolved?",
       answer:
-        "A legal notice should be reviewed carefully before responding. The response should address the relevant facts, contractual obligations and legal position while protecting the client's commercial interests.",
+        "Many partnership disputes are resolved by negotiation or under the dispute-resolution clause in the partnership deed, which often provides for arbitration. Otherwise, a partner may seek remedies under the Indian Partnership Act, 1932, such as dissolution of the firm by the court and rendition of accounts. Registration of the firm matters: under Section 69, an unregistered firm and its partners face restrictions on suing to enforce contractual rights, although a suit for dissolution or for accounts of a dissolved firm is not barred.",
     },
     {
-      question: "Do you handle commercial disputes in Bengaluru?",
+      question: "What should I do if I receive a commercial legal notice?",
       answer:
-        "Yes. Falcon Lex Legal is based in Bengaluru and assists businesses with commercial disputes, contract matters and related proceedings before the appropriate courts and forums. The suitable forum depends on the nature and value of the dispute.",
+        "Do not ignore it, and avoid replying hastily or admitting liability. Note any deadline mentioned in the notice, collect the contract, invoices and correspondence, and have the notice reviewed by an advocate. A considered reply can set out your position, dispute incorrect claims and preserve your rights, and the notice may also indicate whether mediation or arbitration is being proposed.",
+    },
+    {
+      question: "Can a commercial dispute be resolved without going to court?",
+      answer:
+        "Yes. Commercial disputes are often resolved through negotiation, mediation or arbitration. Under Section 12A of the Commercial Courts Act, 2015, a commercial suit that does not contemplate urgent interim relief cannot be filed until the plaintiff has first attempted pre-institution mediation, and the Supreme Court in Patil Automation Pvt. Ltd. v. Rakheja Engineers Pvt. Ltd. (2022) held this requirement to be mandatory. A settlement reached in such mediation has the same status and effect as an arbitral award. Where the contract contains an arbitration clause, the dispute may be referred to arbitration.",
+    },
+    {
+      question: "What is the role of a Commercial Court in business disputes?",
+      answer:
+        "Commercial Courts are designated under the Commercial Courts Act, 2015 to decide commercial disputes of the specified value, such as disputes over ordinary transactions of traders, sale of goods and provision of services, distribution and franchising agreements, partnership and shareholders' agreements, and construction contracts. They follow the Code of Civil Procedure as amended for commercial disputes, which includes case management hearings, summary judgment and strict time limits for filing written statements. Appeals lie under Section 13 of the Act. Whether a dispute falls before a Commercial Court depends on its nature and value.",
+    },
+    {
+      question: "What documents are required for a commercial litigation consultation?",
+      answer:
+        "Useful documents include the contract, purchase orders or work orders and any amendments; invoices, delivery records and payment records; ledgers or account statements; emails, letters and messages exchanged with the other party; legal notices and replies; and, for partnership or company disputes, the partnership deed, shareholders' agreement or relevant company records. A short chronology of events is also helpful.",
+    },
+    {
+      question: "Does Falcon Lex Legal assist with commercial disputes in Bengaluru and across Karnataka?",
+      answer:
+        "Yes. Falcon Lex Legal is based in Bengaluru and assists businesses with commercial disputes before the Commercial Courts, civil courts, the High Court of Karnataka and other appropriate forums across Karnataka. The suitable forum depends on the nature and value of the dispute. Consultations are available by appointment at our office, and e-consultation can also be arranged.",
     },
   ];
 
   return (
     <main className="min-h-screen bg-[#0A0A0A] text-[#F5F1E8]">
-      <Seo title="Commercial Litigation in Bengaluru | Falcon Lex Legal" description="Falcon Lex Legal assists with business, commercial and contractual disputes in Bengaluru, including proceedings before appropriate courts and forums." path="/practice-areas/commercial-litigation" />
-      <JsonLd data={practiceAreaSchemas({ name: "Commercial Litigation", path: "/practice-areas/commercial-litigation", description: "Falcon Lex Legal assists with business, commercial and contractual disputes in Bengaluru, including proceedings before appropriate courts and forums.", faqs })} />
+      <Seo title={SEO_TITLE} description={SEO_DESCRIPTION} path="/practice-areas/commercial-litigation" />
+      <JsonLd data={practiceAreaSchemas({ name: "Commercial Litigation", path: "/practice-areas/commercial-litigation", description: SEO_DESCRIPTION, faqs })} />
       {/* HERO */}
       <section className="relative min-h-[520px] overflow-hidden bg-[#0A0A0A]">
         <img
           src="/commercial-litigation.jpg"
-          alt="Two people signing a commercial agreement at a desk with a gavel and scales of justice"
+          alt="Two people signing a commercial agreement at a desk with a gavel and scales of justice, representing commercial litigation in Bengaluru"
           loading="eager"
           fetchPriority="high"
           decoding="async"
@@ -113,13 +137,13 @@ export default function CommercialLitigation() {
             </p>
 
             <h1 className="mt-4 font-serif text-5xl leading-tight text-[#F5F1E8] sm:text-6xl lg:text-7xl">
-              Commercial Litigation Advocates in Bengaluru
+              Commercial Litigation Lawyers in Bangalore
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#D0D6D9] sm:text-lg">
-              Strategic legal representation in business disputes, commercial
-              contracts, partnership matters, payment disputes and other
-              corporate and commercial litigation.
+              Legal representation in business disputes, commercial contract
+              disputes, partnership and shareholder matters, payment claims and
+              commercial court proceedings.
             </p>
           </div>
         </div>
@@ -136,25 +160,31 @@ export default function CommercialLitigation() {
               </p>
 
               <h2 className="mt-4 font-serif text-4xl leading-tight text-[#0A0A0A] sm:text-5xl">
-                Commercial and Business Disputes in Bengaluru
+                Commercial and Business Dispute Lawyers in Bengaluru
               </h2>
 
               <div className="mt-7 h-px w-16 bg-[#C5A45D]" />
 
               <div className="mt-8">
                 <p className="text-[15px] leading-8 text-[#444444]">
-                  Commercial Litigation covers disputes arising from business
-                  relationships, commercial agreements, corporate transactions
-                  and contractual obligations.
+                  Commercial litigation covers disputes arising from business
+                  relationships, including commercial contracts, partnerships,
+                  shareholder arrangements, supply and service agreements and
+                  unpaid dues. Commercial disputes of the specified value are
+                  heard by Commercial Courts under the Commercial Courts Act,
+                  2015, which has its own procedure and time limits.
                 </p>
 
                 <p className="mt-6 text-[15px] leading-8 text-[#444444]">
-                  We assist businesses, companies, entrepreneurs and other
-                  commercial stakeholders in assessing disputes and pursuing
+                  You may need a commercial litigation lawyer in Bangalore when a
+                  customer or counterparty stops paying, a supplier or service
+                  provider fails to perform, a partner or co-shareholder
+                  breaches agreed terms, or your business receives a legal
+                  notice or summons. Falcon Lex Legal is a Bengaluru law firm
+                  assisting businesses, companies, entrepreneurs and
+                  partnerships in assessing commercial disputes and pursuing
                   appropriate legal remedies while keeping their commercial
-                  interests in focus. Falcon Lex Legal is a Bengaluru law firm
-                  assisting businesses and individuals with commercial
-                  disputes before the appropriate courts and forums.
+                  interests in focus.
                 </p>
 
                 <p className="mt-6 text-[15px] leading-8 text-[#444444]">
@@ -171,11 +201,11 @@ export default function CommercialLitigation() {
             {/* Matters */}
             <div className="rounded-2xl bg-[#0A0A0A] p-8 sm:p-10 lg:p-5">
               <p className="text-[10px] font-semibold uppercase tracking-[3px] text-[#C5A45D]">
-                Matters We Handle
+                Practice Focus
               </p>
 
               <h2 className="mt-1 font-serif text-3xl leading-tight text-white sm:text-4xl">
-                Commercial Litigation Matters
+                Commercial Litigation Matters We Handle
               </h2>
 
               <div className="mt-7 h-px w-16 bg-[#C5A45D]" />
@@ -185,9 +215,9 @@ export default function CommercialLitigation() {
                   <div key={matter} className="group flex items-start gap-3">
                     <span className="mt-[8px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#C5A45D]" />
 
-                    <span className="text-[14px] leading-6 text-white/80 transition-colors duration-200 group-hover:text-[#C5A45D]">
+                    <h3 className="text-[14px] leading-6 text-white/80 transition-colors duration-200 group-hover:text-[#C5A45D]">
                       {matter}
-                    </span>
+                    </h3>
                   </div>
                 ))}
               </div>
@@ -205,13 +235,14 @@ export default function CommercialLitigation() {
             </p>
 
             <h2 className="mt-4 font-serif text-3xl leading-tight text-[#0A0A0A] sm:text-4xl">
-              Commercial Litigation Services in Bengaluru
+              Our Commercial Litigation Services
             </h2>
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#666666]">
-              Legal assistance across the different stages of a commercial
-              dispute, from initial assessment and documentation to
-              representation, interim relief and appeals.
+              Whether you need a commercial dispute lawyer in Bangalore to
+              recover unpaid dues, a business dispute lawyer for a partnership
+              or shareholder disagreement, or representation before the
+              Commercial Courts, we assist at each stage of the dispute.
             </p>
           </div>
 
@@ -254,7 +285,7 @@ export default function CommercialLitigation() {
               </p>
 
               <h2 className="mt-4 font-serif text-3xl leading-tight text-[#F5F1E8] sm:text-4xl">
-                Careful Review. Strategic Commercial Representation.
+                Our Approach to Commercial Dispute Resolution
               </h2>
             </div>
 
@@ -262,16 +293,93 @@ export default function CommercialLitigation() {
               <p>
                 Commercial disputes can involve contracts, financial records,
                 business relationships and significant commercial interests.
-                Careful review of the available documents and circumstances
-                helps identify the relevant issues and potential legal
-                remedies.
+                Our approach focuses on understanding the client&apos;s
+                commercial objectives and generally involves the following
+                stages.
               </p>
 
               <p>
-                 Our approach focuses on understanding the client&apos;s commercial
-                objectives, assessing the relevant agreements and records and
-                preparing the matter for appropriate legal proceedings while
-                keeping the client informed throughout the process.
+                1. Assessment: reviewing the agreements, transaction records
+                and correspondence, and identifying the legal issues,
+                limitation, the appropriate forum and whether the contract
+                contains an arbitration clause.
+              </p>
+
+              <p>
+                2. Notice and settlement: sending or replying to legal notices
+                and exploring settlement, including pre-institution mediation
+                under Section 12A of the Commercial Courts Act, 2015 where it
+                applies, or{" "}
+                <Link href="/practice-areas/arbitration-mediation">mediation and arbitration</Link>{" "}
+                where appropriate.
+              </p>
+
+              <p>
+                3. Litigation: drafting pleadings, seeking interim relief where
+                urgent protection is needed, and representing the client
+                through hearings, evidence and arguments.
+              </p>
+
+              <p>
+                4. Appeals: advising on the judgment and pursuing or defending
+                appeals and related proceedings, while keeping the client
+                informed throughout the process.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* WHY SEEK ASSISTANCE — WHITE (reuses existing section classes) */}
+      <section className="bg-white py-20 sm:py-12">
+        <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-12">
+          <div className="grid gap-8 lg:grid-cols-2 lg:gap-20">
+            <div>
+              <p className="text-[10px] font-semibold uppercase tracking-[3px] text-[#C5A45D]">
+                Commercial Courts
+              </p>
+
+              <h2 className="mt-4 font-serif text-3xl leading-tight text-[#0A0A0A] sm:text-4xl">
+                Why Seek Legal Assistance for Commercial Disputes?
+              </h2>
+            </div>
+
+            <div className="space-y-4 text-[15px] leading-8 text-[#444444]">
+              <p>
+                Commercial disputes follow specific procedural rules. Before
+                the Commercial Courts, pleadings must be verified by a
+                statement of truth, the written statement must be filed within
+                strict time limits, and the court may decide a claim by
+                summary judgment where the defence has no real prospect of
+                success.
+              </p>
+
+              <p>
+                Pre-institution mediation is required before filing a
+                commercial suit unless urgent interim relief is contemplated,
+                and the choice between a commercial suit, a summary suit and
+                arbitration depends on the contract and the claim. Early advice
+                helps preserve evidence, avoid missing limitation periods and
+                choose the right route.
+              </p>
+
+              <p>
+                Some disputes are better addressed under other practice areas:
+                loan recovery by banks and SARFAESI matters are handled by our{" "}
+                <Link href="/practice-areas/banking-sarfaesi">banking and SARFAESI</Link>{" "}
+                practice, general civil suits by our{" "}
+                <Link href="/practice-areas/civil-litigation">civil litigation</Link>{" "}
+                practice, and preventive legal advice by our{" "}
+                <Link href="/practice-areas/legal-advisory">legal advisory</Link>{" "}
+                practice.
+              </p>
+
+              <p>
+                We give a realistic assessment of the merits, costs and risks
+                of each matter, and no outcome can be guaranteed.{" "}
+                <Link href="/#contact">Contact Falcon Lex Legal</Link> to
+                discuss your matter with a commercial litigation advocate in
+                Bangalore.
               </p>
             </div>
           </div>
@@ -288,9 +396,9 @@ export default function CommercialLitigation() {
               </p>
 
               <h2 className="mt-4 font-serif text-4xl leading-tight text-[#0A0A0A] sm:text-5xl">
-                Commercial Litigation
+                Frequently Asked Questions
                 <br />
-                FAQs
+                on Commercial Litigation
               </h2>
 
               <p className="mt-5 max-w-sm text-sm leading-7 text-[#666666]">
@@ -352,4 +460,3 @@ export default function CommercialLitigation() {
     </main>
   );
 }
-
