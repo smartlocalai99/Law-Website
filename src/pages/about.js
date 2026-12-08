@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "../lib/schema";
 export default function About() {
   return (
     <>
-      <Seo title="About the Firm | Falcon Lex Legal, Bengaluru" description="Learn about Falcon Lex Legal, a Bengaluru-based practice focused on litigation, property matters, dispute resolution and legal representation across Karnataka." path="/about" />
+      <Seo title="About Falcon Lex Legal | Law Firm in Bangalore" description="Learn about Falcon Lex Legal, a Bengaluru-based law firm providing legal counsel and representation in litigation, property, commercial and dispute resolution matters across Karnataka." path="/about" />
       <JsonLd data={breadcrumbSchema([{ name: "About", path: "/about" }])} />
       <Header />
 
@@ -41,22 +41,23 @@ export default function About() {
   <div className="relative z-10 mx-auto flex min-h-[620px] max-w-7xl items-center px-8 py-20 sm:px-10 lg:px-16 lg:py-28">
     <div className="max-w-4xl">
 
-      <p className="text-[9px] font-semibold uppercase tracking-[3px] text-[#C5A45D]">
-        About Falcon Lex Legal · Bengaluru
-      </p>
+      <h1 className="text-[9px] font-semibold uppercase tracking-[3px] text-[#C5A45D]">
+        About Falcon Lex Legal – Advocates and Legal Representation in Bengaluru
+      </h1>
 
-      <h1 className="mt-5 max-w-4xl font-serif text-5xl leading-[1.05] tracking-[-1px] sm:text-6xl lg:text-7xl">
+      {/* Visual tagline (kept as designed; not a semantic heading) */}
+      <p className="mt-5 max-w-4xl font-serif text-5xl leading-[1.05] tracking-[-1px] sm:text-6xl lg:text-7xl">
         Legal knowledge.
         <br />
         Strategic representation.
-      </h1>
+      </p>
 
       <div className="mt-7 h-[2px] w-[45px] bg-[#C5A45D]" />
 
       <p className="mt-7 max-w-2xl text-sm leading-7 text-[#D0D0D0] sm:text-base">
-        Falcon Lex Legal is a Bengaluru-based law firm focused on
-        litigation, real estate, dispute resolution and strategic legal
-        representation across Karnataka.
+        Falcon Lex Legal is a Bengaluru-based law firm providing legal
+        counsel and representation in litigation, real estate, commercial
+        and dispute resolution matters across Karnataka.
       </p>
 
     </div>
@@ -85,7 +86,7 @@ export default function About() {
                 </p>
 
                 <h2 className="mt-3 max-w-md font-serif text-3xl leading-tight sm:text-4xl">
-                  About Falcon Lex Legal
+                  A Bengaluru-Based Law Firm Focused on Strategic Legal Representation
                 </h2>
 
               </div>
@@ -96,12 +97,14 @@ export default function About() {
               <div>
 
                 <p className="text-sm leading-8 text-[#555555] sm:text-base">
-                  Falcon Lex Legal is a Bengaluru-based law firm with a strong
-                  focus on litigation, real estate, dispute resolution and
-                  strategic legal representation. The firm represents
-                  individuals, businesses, corporates, real estate developers,
-                  financial institutions and other clients before courts,
-                  tribunals and regulatory forums across Karnataka.
+                  Falcon Lex Legal is a law firm based in Bengaluru, Karnataka,
+                  providing legal counsel and representation to individuals and
+                  organisations. Its practice includes litigation, real estate
+                  and property matters, commercial matters and dispute
+                  resolution. The firm represents individuals, businesses,
+                  corporates, real estate developers, financial institutions
+                  and other clients before courts, tribunals and regulatory
+                  forums across Karnataka.
                 </p>
 
                 <p className="mt-6 text-sm leading-8 text-[#555555] sm:text-base">
@@ -130,6 +133,197 @@ export default function About() {
 
 
         {/* =====================================================
+            OUR LEGAL PRACTICE AREAS (reuses this page's existing classes)
+        ===================================================== */}
+
+        <section className="bg-[#F8F7F4]">
+
+          <div className="mx-auto max-w-7xl px-8 py-16 sm:px-10 lg:px-16 lg:py-24">
+
+            <div className="grid gap-12 lg:grid-cols-[40%_60%] lg:gap-20">
+
+              {/* LEFT */}
+
+              <div>
+
+                <div className="h-[2px] w-[38px] bg-[#C5A45D]" />
+
+                <p className="mt-4 text-[9px] font-semibold uppercase tracking-[3px] text-[#777777]">
+                  Practice Areas
+                </p>
+
+                <h2 className="mt-3 max-w-md font-serif text-3xl leading-tight sm:text-4xl">
+                  Our Legal Practice Areas
+                </h2>
+
+              </div>
+
+
+              {/* RIGHT */}
+
+              <div className="space-y-8">
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Civil and Criminal Litigation
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Civil suits, injunctions, recovery claims and appeals
+                    through our <Link href="/practice-areas/civil-litigation">civil litigation</Link> practice,
+                    and bail, FIR quashing, trials and appeals through our{" "}
+                    <Link href="/practice-areas/criminal-litigation">criminal litigation</Link> practice.
+                  </p>
+                </div>
+
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Real Estate and Property Law
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Title verification, property documentation and property
+                    disputes through our{" "}
+                    <Link href="/practice-areas/real-estate-property-law">real estate and property law</Link> practice,
+                    and homebuyer complaints and appeals under the RERA Act
+                    through our <Link href="/practice-areas/rera-litigation">RERA litigation</Link> practice.
+                  </p>
+                </div>
+
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Commercial and Banking Disputes
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Business and contractual disputes through our{" "}
+                    <Link href="/practice-areas/commercial-litigation">commercial litigation</Link> practice,
+                    and SARFAESI and Debt Recovery Tribunal matters through
+                    our <Link href="/practice-areas/banking-sarfaesi">banking and SARFAESI</Link> practice.
+                  </p>
+                </div>
+
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Family and Matrimonial Matters
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Divorce, child custody, maintenance and related family
+                    matters through our{" "}
+                    <Link href="/practice-areas/family-matrimonial-law">family and matrimonial law</Link> practice.
+                  </p>
+                </div>
+
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Arbitration, Mediation and Legal Advisory
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Arbitration, mediation and negotiated settlements through
+                    our <Link href="/practice-areas/arbitration-mediation">arbitration and mediation</Link> practice,
+                    and legal consultations and document review through our{" "}
+                    <Link href="/practice-areas/legal-advisory">legal advisory</Link> practice.
+                  </p>
+                </div>
+
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Contract Drafting and Legal Documentation
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Drafting, review and revision of agreements and related
+                    legal documents through our{" "}
+                    <Link href="/practice-areas/contract-drafting">contract drafting</Link> practice.
+                  </p>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        {/* =====================================================
+            MEET OUR ADVOCATES (reuses this page's existing classes)
+        ===================================================== */}
+
+        <section className="bg-white">
+
+          <div className="mx-auto max-w-7xl px-8 py-16 sm:px-10 lg:px-16 lg:py-24">
+
+            <div className="grid gap-12 lg:grid-cols-[38%_62%] lg:gap-20">
+
+              {/* LEFT */}
+
+              <div>
+
+                <div className="h-[2px] w-[38px] bg-[#C5A45D]" />
+
+                <p className="mt-4 text-[9px] font-semibold uppercase tracking-[3px] text-[#777777]">
+                  Our Advocates
+                </p>
+
+                <h2 className="mt-3 max-w-md font-serif text-3xl leading-tight sm:text-4xl">
+                  Meet Our Advocates
+                </h2>
+
+              </div>
+
+
+              {/* RIGHT */}
+
+              <div className="space-y-8">
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Yashwanth Ovarsu
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Advocate, litigation and dispute resolution. Yashwanth
+                    Ovarsu is a Bengaluru-based advocate at Falcon Lex Legal,
+                    with a practice focused on litigation, dispute resolution
+                    and strategic legal representation.{" "}
+                    <Link href="/advocates/yashwanth-ovarsu">View the profile of Yashwanth Ovarsu</Link>.
+                  </p>
+                </div>
+
+
+                <div>
+                  <h3 className="font-serif text-xl">
+                    Kishan Shetty S.R.
+                  </h3>
+
+                  <p className="mt-2 text-sm leading-7 text-[#666666]">
+                    Advocate, real estate and dispute resolution counsel.
+                    Kishan Shetty S.R. is a Bengaluru-based advocate at Falcon
+                    Lex Legal, with a practice in litigation and real estate
+                    matters.{" "}
+                    <Link href="/advocates/kishan-shetty">View the profile of Kishan Shetty S.R.</Link>.
+                  </p>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        {/* =====================================================
             OUR APPROACH
         ===================================================== */}
 
@@ -145,15 +339,16 @@ export default function About() {
 
                 <div className="h-[2px] w-[38px] bg-[#C5A45D]" />
 
-                <p className="mt-4 text-[9px] font-semibold uppercase tracking-[3px] text-[#C5A45D]">
-                  Our Approach
-                </p>
+                <h2 className="mt-4 text-[9px] font-semibold uppercase tracking-[3px] text-[#C5A45D]">
+                  Our Approach to Legal Practice
+                </h2>
 
-                <h2 className="mt-3 max-w-md font-serif text-3xl leading-tight sm:text-4xl">
+                {/* Visual tagline (kept as designed; not a semantic heading) */}
+                <p className="mt-3 max-w-md font-serif text-3xl leading-tight sm:text-4xl">
                   Strategy over
                   <br />
                   routine representation.
-                </h2>
+                </p>
 
               </div>
 
@@ -163,10 +358,13 @@ export default function About() {
               <div>
 
                 <p className="text-sm leading-8 text-[#BDBDBD] sm:text-base">
-                  Falcon Lex Legal approaches every matter by understanding
-                  the facts in depth, identifying the decisive legal issues,
+                  Falcon Lex Legal approaches every matter by first
+                  understanding the client&apos;s objectives and the facts in
+                  depth, reviewing the relevant documents, researching the
+                  applicable law, identifying the decisive legal issues,
                   anticipating the opposing case and developing a legal
-                   strategy aligned with the client&apos;s objectives.
+                  strategy aligned with those objectives before preparing for
+                  representation.
                 </p>
 
                 <p className="mt-6 text-sm leading-8 text-[#BDBDBD] sm:text-base">
@@ -210,17 +408,18 @@ export default function About() {
 
                 <div className="h-[2px] w-[38px] bg-[#C5A45D]" />
 
-                <p className="mt-4 text-[9px] font-semibold uppercase tracking-[3px] text-[#777777]">
-                  What Defines Us
-                </p>
+                <h2 className="mt-4 text-[9px] font-semibold uppercase tracking-[3px] text-[#777777]">
+                  Our Professional Values
+                </h2>
 
-                <h2 className="mt-3 max-w-md font-serif text-3xl leading-tight sm:text-4xl">
+                {/* Visual tagline (kept as designed; not a semantic heading) */}
+                <p className="mt-3 max-w-md font-serif text-3xl leading-tight sm:text-4xl">
                   Professional.
                   <br />
                   Practical.
                   <br />
                   Purposeful.
-                </h2>
+                </p>
 
               </div>
 
@@ -298,7 +497,7 @@ export default function About() {
             </p>
 
             <h2 className="mt-3 font-serif text-3xl sm:text-4xl">
-              Professional Legal Counsel
+              Courts and Legal Forums Across Karnataka
             </h2>
 
             <p className="mt-6 text-sm leading-8 text-[#666666] sm:text-base">
@@ -307,6 +506,16 @@ export default function About() {
               approach combines legal knowledge, courtroom experience,
               strategic thinking, meticulous preparation and practical advice
               to address the particular requirements of each client and matter.
+            </p>
+
+            <p className="mt-6 text-sm leading-8 text-[#666666] sm:text-base">
+              The firm represents clients before the High Court of Karnataka,
+              City Civil Courts, Commercial Courts, Family Courts, Magistrate
+              Courts, District and Sessions Courts, K-RERA, KREAT, Debt
+              Recovery Tribunals and other judicial forums across Karnataka.
+              Consultations are available by prior appointment at our office
+              on Commercial Street, Bengaluru, and e-consultation can also be
+              arranged.
             </p>
 
           </div>
@@ -327,7 +536,7 @@ export default function About() {
             </p>
 
             <h2 className="mt-3 font-serif text-3xl sm:text-4xl">
-              Discuss Your Legal Matter
+              Contact Falcon Lex Legal
             </h2>
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#BDBDBD]">
